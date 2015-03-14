@@ -12,7 +12,7 @@ http://www.cs.bath.ac.uk/~jjb/web/BOD/abode.html
 
 ---
 ## Downloads ##
-Find all files needed to run the ABODE plus some additional things :) in our [Downloads](https://github.com/suegy/abode-star/wiki/Downloads).
+Find all files needed to run the ABODE plus some additional things in our [Downloads](https://github.com/suegy/abode-star/wiki/Downloads). :)
 
 
 ## Starcraft AI Show Case ##
