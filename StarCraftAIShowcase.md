@@ -98,7 +98,7 @@ Download and Install a [JAVA sdk](http://www.oracle.com/technetwork/java/javase/
   * [Download](http://code.google.com/p/bwapi/downloads/detail?name=BWAPI_3.6.1.zip&can=1&q=) and Install *[BWAPI](http://code.google.com/p/bwapi/)* _(tested with 3.6.1)_
     * follow the installation instructions in the contained _README_ file
   * Set Up **POSH Starcraft AI**
-    * extract from [file](http://code.google.com/p/abode-star/downloads/detail?name=davies-sd-code-2012-05.zip&can=2&q= bod) the `posh-library` into the jyposh library folder, eg. move `starcraftbod` to `X:\Projects\jyposh-651\library`
+    * extract from [file](http://code.google.com/p/abode-star/downloads/detail?name=davies-sd-code-2012-05.zip&can=2&q=bod) the `posh-library` into the jyposh library folder, eg. move `starcraftbod` to `X:\Projects\jyposh-651\library`
     * extract `behaviours-jniwapi` into a directory of your choice, eg. `X:\Projects\`
     * add the `AIClient.jar` from the previously extracted _jniwapi_ release folder to your _CLASSPATH_
     * extract `ExampleAIClient.dll` to your jyPOSH directory
